@@ -6,3 +6,5 @@ This was added on the cloned repository.
 
 This was added to create a merge conflict.
 
+This is a note from Tabea
+
